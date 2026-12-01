@@ -35,6 +35,12 @@ h1{font-family:Fraunces,serif;font-size:clamp(34px,6vw,60px);line-height:1.08;ma
 .facts{max-width:760px;margin:0 auto 60px;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}
 .facts div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.facts b{display:block;font-family:Fraunces,serif;font-size:24px;color:var(--green)}
 .facts span{font-size:14px;color:var(--muted)}
+.videos{max-width:1040px;margin:0 auto 60px;padding:0 20px;text-align:center}
+.videos h2{font-family:Fraunces,serif;color:var(--green);font-size:28px;margin:0 0 18px}
+.vrow{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;justify-content:center}
+.vrow iframe{width:240px;aspect-ratio:9/16;height:auto;flex:none;border:0;border-radius:20px;background:#000;scroll-snap-align:start}
+.videos .more{display:inline-block;margin-top:16px;color:var(--green);font-weight:600}
+@media(max-width:820px){.vrow{justify-content:flex-start}.vrow iframe{width:72vw;max-width:260px}}
 footer{max-width:1040px;margin:0 auto;border-top:1px solid var(--line);padding:24px 20px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--green)}
 @media(max-width:760px){.route{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr}}
 </style>
@@ -55,6 +61,11 @@ footer{max-width:1040px;margin:0 auto;border-top:1px solid var(--line);padding:2
 </section>
 <section class="shots" aria-label="App screenshots">
   <img src="img/01-home.png" alt="Home screen"><img src="img/02-airport-to-hotel.png" alt="Airport to hotel steps"><img src="img/03-course.png" alt="Walk map"><img src="img/05-food-map.png" alt="Food map"><img src="img/06-stamps.png" alt="Stamp book">
+</section>
+<section class="videos" aria-label="Short videos">
+  <h2>See it in 15 seconds</h2>
+  <div class="vrow"><iframe src="https://www.youtube-nocookie.com/embed/nzLC68vnIvI" title="Just landed in Seoul? Do this first" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><iframe src="https://www.youtube-nocookie.com/embed/acdYuINgjNU" title="Where Seoul locals eat" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><iframe src="https://www.youtube-nocookie.com/embed/V2wJQc1wBEQ" title="Your Seoul trip, from arrival to departure" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <a class="more" href="https://www.youtube.com/@seoulquestapp">More on YouTube →</a>
 </section>
 <section class="facts">
   <div><b>Free</b><span>Every walk, during launch</span></div>
